@@ -1,0 +1,130 @@
+.product-details-section {
+    padding: 80px 0;
+}
+
+.product-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.product-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--light-gray);
+    padding: 20px;
+}
+
+.product-info h1 {
+    font-size: 3em;
+    margin-bottom: 30px; /* Increased from 20px */
+    font-family: var(--poppins-font);
+}
+
+.product-info .price {
+    font-size: 1.5em;
+    font-weight: 500;
+    margin-bottom: 30px;
+    color: var(--medium-gray);
+    font-family: var(--poppins-font);
+}
+
+.product-info .description {
+    margin-bottom: 30px;
+}
+
+.product-info .description p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+    font-family: var(--poppins-font);
+}
+
+.product-info .btn {
+    margin-top: 20px;
+}
+
+.btn-buy-now {
+    background-color: var(--error-color);
+    border-color: var(--error-color);
+}
+
+.product-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.product-meta {
+    margin-top: 30px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.meta-icon {
+    width: 28px;
+    height: 28px;
+    margin-right: 10px;
+}
+
+.in-stock {
+    color: var(--success-color);
+    font-weight: 500;
+}
+
+.performance {
+    margin-top: 30px;
+}
+
+.performance h3 {
+    font-size: 1.5em;
+    margin-bottom: 20px; /* Increased from 15px */
+    font-family: var(--poppins-font);
+}
+
+.performance ul {
+    list-style: none;
+    padding: 0;
+}
+
+.performance ul li {
+    margin-bottom: 10px;
+    list-style-type: disc;
+    margin-left: 20px;
+    font-family: var(--poppins-font);
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animated-checkmark {
+  animation: pulse 1.5s infinite;
+}
+
+
+@media (max-width: 992px) {
+    .product-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        margin-bottom: 40px;
+    }
+
+    .product-info h1 {
+        font-size: 2.5em;
+    }
+}
